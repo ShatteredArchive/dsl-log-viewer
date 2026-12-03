@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {
   parseDmgLine, parseDefenceEvent, parseDefenceLine, dmgSource, dmgTarget, stripAnsi,
-  computeDefenceStats, buildFightSummaryLines, WEAPON_EFFECT,
+  computeDefenceStats, buildFightSummaryLines, WEAPON_EFFECT, WEAPON_EFFECT_DAMAGE,
 } from '../src/damageParser.ts';
 
 const lines = fs.readFileSync(new URL('./fixtures/tobryck-duel-plain.txt', import.meta.url), 'utf8').split(/\r?\n/);
@@ -83,6 +83,9 @@ test('item procs are one clean "Weapon effect" actor, never a sentence fragment,
   const procEvents = events.filter(e => e.source === WEAPON_EFFECT);
   assert.equal(procEvents.length, procs);
   assert.ok(procEvents.every(e => e.target === 'Tobryck'));
+  // a proc is a weapon flag worth about 5, not the 10.5 of the "hits" tier
+  assert.ok(procEvents.every(e => e.value === WEAPON_EFFECT_DAMAGE));
+  assert.equal(parseDmgLine("Your jab hits Tobryck.").value, 10.5);
   assert.ok(!events.some(e => /erupts|flash/i.test(e.source)));
   const text = buildFightSummaryLines(events).map(stripAnsi).join('\n');
   assert.deepEqual([...text.matchAll(/^\s+(\S+ vs [^:]+): \d+\/\d+ defended/gm)].map(m => m[1]).sort(), ['Tobryck vs You', 'You vs Tobryck']);

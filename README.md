@@ -62,4 +62,23 @@ Defences · rate = defended ÷ (defended + hit); misses shown apart
 * **Every input format** gets the tally on screen: raw log, Mudlet timestamped, plain text with `HH:MM:SSa|p`, plain text and ANSI plain text. Timestamped formats split rounds on a 4 s gap, untimestamped ones on a blank line or prompt line, and the whole paste is one fight.
 * **Exports match the screen.** In the Paste viewer, Copy/Download Plain Text, BBCode, HTML and the PNG are built through the same render path as the on-screen terminal, so they carry the inline damage numbers, round summaries, fight summary and the Defences block. The **Skip** checkboxes apply to them (Skip damage summaries gives the raw log text). Playback's exports always worked this way.
 
+## Damage tiers and weapon flags (measured from the server log corpus, 2026-12-02)
+
+`DAMAGE_VALUES` holds one number per verb. It is the **midpoint of a band** (`DAMAGE_RANGES` in `src/damageParser.ts` has the bands): scratches 1-4, grazes 5-8, hits 9-12, injures 13-16, wounds 17-20, mauls 21-24, decimates 25-28, devastates 29-32, maims 33-36, MUTILATES 37-40 ... MANGLES 53-56, DEMOLISHES 57-60, DEVASTATES 61-75, then 25 wide: OBLITERATES 76-100, ANNIHILATES 101-125, ERADICATES 126-150, GHASTLY 151-175 ... INDESCRIBABLE 251-275, UNSPEAKABLE 276+. It is not a median or an average of observed damage.
+
+Checked on 797,955 combat rounds (HP from the `char_data` before each prompt) by looking at rounds where exactly one damage line was aimed at You, with no flag, heal, tick or bleed line. The **upper edge of every band holds exactly** (the most HP ever lost for one line: scratches 4, grazes 8, hits 12, injures 16, wounds 20, mauls 24, decimates 28, devastates 32, maims 36, MUTILATES 40, DISEMBOWELS 44, DISMEMBERS 48, MASSACRES 52, MANGLES 56, DEMOLISHES 60, ANNIHILATES 125). The **lower edge does not**: HP actually lost is spread from 0 up to the band's top, so a midpoint overstates real HP loss for the low tiers.
+
+| verb | typical HP lost per line (least squares) | as a share of the midpoint |
+|---|---|---|
+| hits (9-12) | 5.0 | 48% |
+| injures (13-16) | 10.5 | 72% |
+| wounds / mauls | 16.5 / 19.7 | 89% / 88% |
+| decimates .. DISMEMBERS | 24.5 .. 44.0 | 92-95% |
+
+So `dmg` totals are "damage the messages imply", and a fight of mostly low tiers reads about twice the HP it really cost.
+
+Weapon flags: only the "A flash of holy/unholy power erupts from <item> and hits X!" lines carry a damage word, so they were being scored as a 10.5 "hit"; they are now a flat `WEAPON_EFFECT_DAMAGE` (5, the owner's figure) under one `Weapon effect` actor. The other flag echoes ("X freezes Y.", "is burned by", "You are shocked by", "draws life from" ...) have no damage word and are not counted at all. HP lost by You per flag line, taken from the same rounds (least squares, a tier hit plus the flag line): shocked 3.3, burned 4.2, frost 3.8, vampiric ("drawing your life away") 3.2, holy wrath 4.4, unholy wrath about 1, mana drain about 1 (it drains mana; HP is noise). Damage in the game is a whole number, so the working values are whole: **shocked 3, burned 4, frost 4, vampiric 3, holy and unholy 5 (the flash) and 4 (the wrath), mana drain 0 HP**. Holy and unholy do the same damage by design; the corpus reading of about 1 for unholy wrath is treated as misleading and is not used. The measured numbers above are HP after any reduction, so the nominal value is probably a little higher, which fits "about 5". The flash lines never land on You in the corpus, so their 5 is the owner's figure, not a measurement.
+
+Reproduce: `node scripts/corpus-hp-rounds.mjs out.tsv` (about 10 minutes, needs the server-log corpus), then `node scripts/corpus-hp-analyse.mjs out.tsv by-verb.json`.
+
 Tests: `pnpm test` (Node's built-in runner). `test/defences.test.mjs` uses real corpus lines; `test/madox-duel.test.mjs` runs a real plain-text duel (`test/fixtures/madox-duel-plain.txt`) and compares the tally with independent line counts from the file; `test/tobryck-duel.test.mjs` (skill-named defences, shield blocks, pit guard, item procs) and `test/rhaxx-duel.test.mjs` (the `  V` marker, the concealed dagger, second pit-guard arm) do the same.

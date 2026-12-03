@@ -34,6 +34,48 @@ export const DAMAGE_VALUES: Record<string, number> = {
   UNSPEAKABLE: 276,
 };
 
+/**
+ * The HP band each damage verb stands for (inclusive). DAMAGE_VALUES above holds the MIDPOINT of these bands
+ * (scratches 1-4 -> 2.5, hits 9-12 -> 10.5, DEVASTATES 61-75 -> 68, ...); it is not a median or an average of
+ * observed damage. The bands are the classic ROM damage-message thresholds and were checked against the server
+ * log corpus (2026-12-02): in rounds where exactly one damage line was aimed at You, the most HP ever lost for a
+ * verb sits on its upper edge (scratches 4, grazes 8, hits 12 ... mangles 56, demolishes 60, annihilates 125).
+ * UNSPEAKABLE is open-ended: 276 and up (its "value" 276 is its floor, not a midpoint).
+ */
+export const DAMAGE_RANGES: Record<string, { min: number; max: number }> = (() => {
+  const bands: Array<[string[], number, number]> = [
+    [['misses', 'miss'], 0, 0],
+    [['scratches', 'scratch'], 1, 4],
+    [['grazes', 'graze'], 5, 8],
+    [['hits', 'hit'], 9, 12],
+    [['injures', 'injure'], 13, 16],
+    [['wounds', 'wound'], 17, 20],
+    [['mauls', 'maul'], 21, 24],
+    [['decimates', 'decimate'], 25, 28],
+    [['devastates', 'devastate'], 29, 32],
+    [['maims', 'maim'], 33, 36],
+    [['MUTILATES', 'MUTILATE'], 37, 40],
+    [['DISEMBOWELS', 'DISEMBOWEL'], 41, 44],
+    [['DISMEMBERS', 'DISMEMBER'], 45, 48],
+    [['MASSACRES', 'MASSACRE'], 49, 52],
+    [['MANGLES', 'MANGLE'], 53, 56],
+    [['DEMOLISHES', 'DEMOLISH'], 57, 60],
+    [['DEVASTATES', 'DEVASTATE'], 61, 75],
+    [['OBLITERATES', 'OBLITERATE'], 76, 100],
+    [['ANNIHILATES', 'ANNIHILATE'], 101, 125],
+    [['ERADICATES', 'ERADICATE'], 126, 150],
+    [['GHASTLY'], 151, 175],
+    [['HORRID'], 176, 200],
+    [['DREADFUL'], 201, 225],
+    [['HIDEOUS'], 226, 250],
+    [['INDESCRIBABLE'], 251, 275],
+    [['UNSPEAKABLE'], 276, Infinity],
+  ];
+  const out: Record<string, { min: number; max: number }> = {};
+  for (const [keys, min, max] of bands) for (const k of keys) out[k] = { min, max };
+  return out;
+})();
+
 // Sorted longest-first so "OBLITERATES" beats "OBLITERATE", etc.
 export const DAMAGE_KEYS_SORTED = Object.keys(DAMAGE_VALUES).sort((a, b) => b.length - a.length);
 
@@ -64,6 +106,43 @@ export interface ParsedDmg {
 }
 
 /**
+ * Damage of one weapon-flag proc, whole numbers (the game deals whole HP). REFERENCE ONLY except `flash`: the
+ * viewer scores just the flash lines, because the other echoes carry no damage word and are not tallied.
+ *
+ * `flash` is the owner's figure; holy and unholy do the same damage (the corpus cannot show it: a flash never lands
+ * on You). The rest are rounded from HP lost by You per flag line, fitted over 797,955 server-log rounds
+ * (see README "Damage tiers and weapon flags"): shocked 3.3, burned 4.2, frost 3.8, vampiric 3.2, holy wrath 4.4.
+ * Unholy wrath measured about 1, which is treated as misleading: it is set equal to holy wrath.
+ */
+export const WEAPON_FLAG_DAMAGE = {
+  /** "A flash of holy|unholy power erupts from <item> and hits X!" */
+  flash: 5,
+  /** Shocking: "You are shocked by <item>." / "X is struck by lightning from <item>." */
+  shocking: 3,
+  /** Flaming: "<item> sears your flesh." / "X is burned by <item>." */
+  flaming: 4,
+  /** Frost: "The cold touch of <item> surrounds you with ice." / "<item> freezes X." */
+  frost: 4,
+  /** Vampiric: "You feel <item> drawing your life away." / "<item> draws life from X." */
+  vampiric: 3,
+  /** Holy wrath: "You feel a surge of <name>'s holy wrath race through your body." */
+  holyWrath: 4,
+  /** Unholy wrath: same damage as holy wrath. */
+  unholyWrath: 4,
+  /** Mana drain takes mana, not HP: "<item> draws energy from X." / "You feel something drawing your energy away." */
+  manaDrain: 1,
+} as const;
+
+/** Damage scored for one item proc line ("A flash of holy power erupts from <item> and hits X!"). */
+export const WEAPON_EFFECT_DAMAGE: number = WEAPON_FLAG_DAMAGE.flash;
+const PROC_RE = /^\s*(?:\[[^\]]*\]\s*)?An?\s.*\berupts from\b.*\band hits?\b/i;
+
+const SPEECH_VERBS = 'say|says|tell|tells|yell|yells|shout|shouts|ask|asks|answer|answers|clan|clans|gossip|gossips|whisper|whispers|chat|chats|reply|replies';
+// A speaker, a speech verb (optionally "in a deep voice" / "(to X)"), then a quote: "<who> says in a deep voice '...'".
+// Or a typed command echo at the start of the line: "say ...", "tell Bob ...", ">Tob ...".
+const SPEECH_RE = new RegExp(`^(?:\\([^)]*\\)\\s*)?(?:[^'"]{1,60}?\\s(?:${SPEECH_VERBS})\\b[^']{0,60}'|(?:${SPEECH_VERBS})\\s)`);
+
+/**
  * Parse a damage keyword from a line that may or may not contain ANSI codes.
  * Strips ANSI first, then case-sensitively matches damage keys (longest first).
  * Returns null if no damage keyword found.
@@ -73,6 +152,11 @@ export function parseDmgLine(line: string): ParsedDmg | null {
   // Defence lines are not damage: "senses they're about to be hit and deflects the blow" contains
   // the damage word "hit" and would otherwise be tallied as a 10.5 hit.
   if (parseDefenceLine(plain)) return null;
+  // "Wimpy set to 50 hit points." (and any other line about hit POINTS) is not a hit.
+  if (/\bhit points?\b/i.test(plain)) return null;
+  // Speech is not combat: "Tobryck says 'hit me'", "You say (to X) 'miss'", "Wolter clans '...'", and the typed
+  // command echo "say hit me" / "clan ...".
+  if (SPEECH_RE.test(plain)) return null;
   // Skip death/kill announcement lines where damage verbs appear in non-combat context
   if (/\bDEAD[.!]/.test(plain) || /\bhits the ground\b/.test(plain)) return null;
   // Skip condition/status lines whose wording happens to contain a damage keyword.
@@ -91,6 +175,9 @@ export function parseDmgLine(line: string): ParsedDmg | null {
     const pre  = idx > 0               ? plain[idx - 1]          : ' ';
     const post = idx + key.length < plain.length ? plain[idx + key.length] : ' ';
     if (/[a-zA-Z]/.test(pre) || /[a-zA-Z]/.test(post)) continue;
+    // An item proc ("A flash of holy power erupts from <item> and hits X!") says "hits" but is a flat weapon
+    // flag worth about 5, not the 10.5 of the "hits" tier.
+    if (PROC_RE.test(plain)) return { key, value: WEAPON_EFFECT_DAMAGE, plainIndex: idx };
     return { key, value: DAMAGE_VALUES[key], plainIndex: idx };
   }
   return null;
