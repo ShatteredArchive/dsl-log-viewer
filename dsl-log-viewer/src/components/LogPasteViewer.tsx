@@ -693,21 +693,26 @@ const LogPasteViewer: FC = () => {
     setTimeout(() => { document.body.removeChild(a); URL.revokeObjectURL(url); }, 100);
   };
 
-  const useRaw = (fmt: Format) => fmt === "rawlog" || fmt === "ansi";
-
-  const prepareText = (e: Entry): string => {
-    if (!parsed) return e.text;
-    if (useRaw(parsed.format)) return e.text;
-    if (dslColorCodes) return applyDslColors(e.text);
-    return colorize(e.text);
+  /**
+   * Export lines exactly as the on-screen terminal shows them: inline damage numbers, round summaries
+   * and the fight summary (with its Defences block), honouring the Skip options. Runs the same
+   * renderEntryTracked path into a capture sink, so every pasted format exports the same way.
+   */
+  const collectExportLines = (): string[] => {
+    if (!parsed) return [];
+    const out: string[] = [];
+    // renderEntryTracked only ever calls writeln; it pads empty lines with " " for xterm.
+    const sink = { writeln: (s: string) => out.push(s === " " ? "" : s) } as unknown as Terminal;
+    const tracker = newTracker();
+    const opts: RenderOpts = { skipAll, skipRounds, skipInline, dslColors: dslColorCodes };
+    for (const entry of parsed.entries) renderEntryTracked(sink, entry, parsed.format, tracker, opts);
+    flushFight(sink, tracker, opts);
+    return out;
   };
 
   const copyPlainText = async () => {
     if (!parsed) return;
-    const lines = parsed.entries.map(e => {
-      if (dslColorCodes) return stripDslCodes(stripAnsi(e.text));
-      return stripAnsi(useRaw(parsed.format) ? e.text : colorize(e.text));
-    });
+    const lines = collectExportLines().map(l => dslColorCodes ? stripDslCodes(stripAnsi(l)) : stripAnsi(l));
     const text = lines.join("\n");
     if (await copyTextToClipboard(text)) markCopied("plain");
     else downloadFile(text, "log.txt");
@@ -715,20 +720,20 @@ const LogPasteViewer: FC = () => {
 
   const copyBBCode = async () => {
     if (!parsed) return;
-    const text = parsed.entries.map(e => ansiToBBCode(prepareText(e))).join("\n");
+    const text = collectExportLines().map(ansiToBBCode).join("\n");
     if (await copyTextToClipboard(text)) markCopied("bbcode");
     else downloadFile(text, "log-bbcode.txt");
   };
 
   const downloadBBCode = () => {
     if (!parsed) return;
-    const lines = parsed.entries.map(e => ansiToBBCode(prepareText(e)));
+    const lines = collectExportLines().map(ansiToBBCode);
     downloadFile(lines.join("\n"), "log-bbcode.txt");
   };
 
   const copyHtml = async () => {
     if (!parsed) return;
-    const htmlLines = parsed.entries.map(e => ansiToHtml(prepareText(e)));
+    const htmlLines = collectExportLines().map(ansiToHtml);
     const fragment = `<pre style="background:#111;color:#ccc;font-family:'Courier New',Courier,monospace;font-size:13px;line-height:1.4;padding:8px;white-space:pre-wrap">\n${htmlLines.join("\n")}\n</pre>`;
     if (await copyTextToClipboard(fragment)) markCopied("html");
     else downloadFile(buildHtmlPage(htmlLines), "log.html", "text/html;charset=utf-8");
@@ -736,7 +741,7 @@ const LogPasteViewer: FC = () => {
 
   const downloadHtml = () => {
     if (!parsed) return;
-    const htmlLines = parsed.entries.map(e => ansiToHtml(prepareText(e)));
+    const htmlLines = collectExportLines().map(ansiToHtml);
     downloadFile(buildHtmlPage(htmlLines), "log.html", "text/html;charset=utf-8");
   };
 
@@ -750,7 +755,7 @@ const LogPasteViewer: FC = () => {
     const defaultColor = "#cccccc";
     const fontSpec = `${fontSize}px "Courier New", Courier, monospace`;
 
-    const lines = parsed.entries.map(e => prepareText(e));
+    const lines = collectExportLines();
     const plainLines = lines.map(l => stripAnsi(l));
 
     const tmp = document.createElement("canvas");

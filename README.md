@@ -56,4 +56,7 @@ Defences · rate = defended ÷ (defended + hit); misses shown apart
 * Wording lives in `DEFENCE_RULES` in `src/damageParser.ts`. Dodge, parry, shield block, "senses your attack coming" and the bystander pit guard line were counted in the server log corpus; slip, "You sense you're about to be hit...", and the other pit guard lines are the owner's wording and have no corpus evidence yet. Third-person dodge/parry/block lines never appear in the corpus, so they are not parsed.
 * The web and mobile combat-compression plugins squelch the same lines (one toggle per defence, Avoidance group); keep the three in step.
 
-Tests: `pnpm test` (Node's built-in runner, `test/defences.test.mjs`, real corpus lines as fixtures).
+* **Every input format** gets the tally on screen: raw log, Mudlet timestamped, plain text with `HH:MM:SSa|p`, plain text and ANSI plain text. Timestamped formats split rounds on a 4 s gap, untimestamped ones on a blank line or prompt line, and the whole paste is one fight.
+* **Exports match the screen.** In the Paste viewer, Copy/Download Plain Text, BBCode, HTML and the PNG are built through the same render path as the on-screen terminal, so they carry the inline damage numbers, round summaries, fight summary and the Defences block. The **Skip** checkboxes apply to them (Skip damage summaries gives the raw log text). Playback's exports always worked this way.
+
+Tests: `pnpm test` (Node's built-in runner). `test/defences.test.mjs` uses real corpus lines; `test/madox-duel.test.mjs` runs a real plain-text duel (`test/fixtures/madox-duel-plain.txt`) and compares the tally with independent line counts from the file.
