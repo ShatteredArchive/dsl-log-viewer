@@ -36,3 +36,24 @@ pnpm clean-jsonl "<raw>.jsonl" "<clean>.txt" ["<out>.jsonl"] [--legacy-export]
 * Load the result on the **JSONL Playback** tab and tick **Skip damage summaries** before using the Copy/Download buttons.
 * **Blank lines:** by default they are written as real blank lines, which needs a viewer build with `recordLines()` in `LogPlayback.tsx`. Older builds add an extra blank line after every record in the exports; for those pass `--legacy-export`, whose exports are right but whose on-screen terminal shows no blank lines between messages.
 * Details of the record shape are in the header of `dsl-log-viewer/scripts/build-clean-jsonl.mjs`.
+
+# Defence tracking
+
+Both viewers (Paste and JSONL Playback) tally avoided attacks next to the damage in every round summary and fight summary:
+dodge, parry, shield block, danger sense, slip and pit guard (a second-forearm deflection counts as its own pit guard defence, shown as `N 2nd arm`).
+
+```
+Defences · rate = defended ÷ (defended + hit); misses shown apart
+  You vs Altacas: 4/9 defended (44.4%)  5 hit · 1 missed  dodge 2 (22.2%) · parry 1 (11.1%) · danger sense 1 (11.1%)
+  Altacas vs You: 3/8 defended (37.5%)  5 hit · 0 missed  slip 1 (12.5%) · pit guard 2 (25.0%) (1 2nd arm)
+  All defenders: 7/17 defended (41.2%)  ...
+```
+
+* **Rows are defender-versus-attacker pairs.** The game only shows a defence to the people in the fight, so only pairs where You are the defender or the attacker (or where a defence was actually seen) are reported. Pooling every damage line aimed at a mob (weapon procs, a steed, other players) inflates the denominator with attacks whose defences are never shown.
+* **Rate = defended ÷ (defended + hit).** Outright misses are listed beside it, not inside it. Hits are every damage line from that attacker, spells included, so judge a mixed spell/melee fight accordingly.
+* A defence that names no attacker (danger sense) goes to the defender's only attacker when there is exactly one (a duel); otherwise to an `unnamed attacker` row.
+* Defence lines are no longer counted as damage. "X senses they're about to be hit and deflects the blow" contains the word "hit" and used to be tallied as a 10.5 hit.
+* Wording lives in `DEFENCE_RULES` in `src/damageParser.ts`. Dodge, parry, shield block, "senses your attack coming" and the bystander pit guard line were counted in the server log corpus; slip, "You sense you're about to be hit...", and the other pit guard lines are the owner's wording and have no corpus evidence yet. Third-person dodge/parry/block lines never appear in the corpus, so they are not parsed.
+* The web and mobile combat-compression plugins squelch the same lines (one toggle per defence, Avoidance group); keep the three in step.
+
+Tests: `pnpm test` (Node's built-in runner, `test/defences.test.mjs`, real corpus lines as fixtures).

@@ -4,7 +4,7 @@ import { Terminal } from "@xterm/xterm";
 import { FitAddon } from "@xterm/addon-fit";
 import "@xterm/xterm/css/xterm.css";
 import {
-  parseDmgLine, dmgSource, dmgTarget, dmgColor, stripAnsi,
+  parseDmgLine, parseDefenceEvent, dmgSource, dmgTarget, dmgColor, stripAnsi,
   dmgAnnotation, buildRoundSummaryLines, buildFightSummaryLines,
   ansiToHtml, buildHtmlPage,
   type DmgEvent,
@@ -467,6 +467,12 @@ function renderEntryTracked(
   }
 
   const dmg = parseDmgLine(text);
+  const def = dmg ? null : parseDefenceEvent(text);
+  if (def) {
+    tracker.round.push(def);
+    tracker.hadRoundDmg = true;
+    if (ts !== undefined) tracker.lastDmgTs = ts;
+  }
 
   if (dmg) {
     const src = dmgSource(plain, dmg.plainIndex);

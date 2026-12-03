@@ -70,6 +70,9 @@ export interface ParsedDmg {
  */
 export function parseDmgLine(line: string): ParsedDmg | null {
   const plain = stripAnsi(line);
+  // Defence lines are not damage: "senses they're about to be hit and deflects the blow" contains
+  // the damage word "hit" and would otherwise be tallied as a 10.5 hit.
+  if (parseDefenceLine(plain)) return null;
   // Skip death/kill announcement lines where damage verbs appear in non-combat context
   if (/\bDEAD[.!]/.test(plain) || /\bhits the ground\b/.test(plain)) return null;
   // Skip condition/status lines whose wording happens to contain a damage keyword.
@@ -145,6 +148,108 @@ export function dmgTarget(textAfterKey: string): string {
   return text;
 }
 
+// ─── Defences ─────────────────────────────────────────────────────────────────
+//
+// A defence line is the game's report that an attack was turned aside. It REPLACES the
+// hit/miss line for that attack (checked against the 2026-11-25 server log: a parried mob
+// attack produces "You parry X's attack." and no damage line), so a defence is its own event.
+//
+// Wording sources: every form marked [corpus] was counted in the server log corpus
+// (C:\Projects\DSL\GameLogs\ShatteredArchive\Docker\game-server, 411 jsonl files);
+// [owner] forms are the owner's own wording for newer messages that the corpus predates.
+// Third-person dodge/parry/shield-block lines were not found in the corpus (the game only
+// shows those to the people involved), so they are deliberately not parsed.
+
+export type DefenceKind = 'dodge' | 'parry' | 'shield block' | 'danger sense' | 'slip' | 'pit guard';
+
+export const DEFENCE_KINDS: readonly DefenceKind[] = [
+  'dodge', 'parry', 'shield block', 'danger sense', 'slip', 'pit guard',
+];
+
+export interface DefenceInfo {
+  kind: DefenceKind;
+  /** Pit guard only: the second forearm deflected a second swing. Counts as its own defence. */
+  second?: boolean;
+}
+
+interface DefenceRule {
+  kind: DefenceKind;
+  second?: boolean;
+  re: RegExp;
+  /** Fixed defender when the line does not name one ("You dodge ..."). */
+  defender?: string;
+  /** Fixed attacker when the line does not name one ("... dodges your attack."). */
+  attacker?: string;
+}
+
+// ['’]: the game uses a plain apostrophe; the second form guards against pasted logs.
+const DEFENCE_RULES: DefenceRule[] = [
+  // dodge
+  { kind: 'dodge', re: /^You dodge (?<a>.+?)['’]s attack\.$/, defender: 'You' },                       // [corpus]
+  { kind: 'dodge', re: /^(?<d>.+?) dodges your attack\.$/, attacker: 'You' },                           // [corpus]
+  // parry
+  { kind: 'parry', re: /^You parry (?<a>.+?)['’]s attack\.$/, defender: 'You' },                        // [corpus]
+  { kind: 'parry', re: /^(?<d>.+?) parries your attack\.$/, attacker: 'You' },                          // [corpus]
+  // shield block
+  { kind: 'shield block', re: /^You block (?<a>.+?)['’]s attack with your shield\.$/, defender: 'You' },  // [corpus]
+  { kind: 'shield block', re: /^(?<d>.+?) blocks your attack with a shield\.$/, attacker: 'You' },        // [corpus]
+  // danger sense: the self form and the bystander form never name the attacker
+  { kind: 'danger sense', re: /^You sense you['’]re about to be hit and deflect the blow\.$/, defender: 'You' }, // [owner]
+  { kind: 'danger sense', re: /^(?<d>.+?) senses your attack coming and avoids its blow\.$/, attacker: 'You' },    // [corpus]
+  { kind: 'danger sense', re: /^(?<d>.+?) senses they['’]re about to be hit and deflects the blow\.$/ },           // [corpus]
+  // slip
+  { kind: 'slip', re: /^You step clear of (?<a>.+?)['’]s swing\.$/, defender: 'You' },                  // [owner]
+  { kind: 'slip', re: /^(?<d>.+?) steps clear of your swing\.$/, attacker: 'You' },                     // [owner]
+  // pit guard, first forearm
+  { kind: 'pit guard', re: /^You catch (?<a>.+?)['’]s blow on your forearms\.$/, defender: 'You' },     // [owner]
+  { kind: 'pit guard', re: /^(?<d>.+?) catches your blow on (?:his|her|its|their) forearms\.$/, attacker: 'You' }, // [owner]
+  { kind: 'pit guard', re: /^(?<d>.+?) catches (?<a>.+?)['’]s blow on (?:his|her|its|their) forearms\.$/ },          // [corpus]
+  // pit guard, second forearm
+  { kind: 'pit guard', second: true, re: /^You turn aside another blow from (?<a>.+?) with your other forearm\.$/, defender: 'You' },                              // [owner]
+  { kind: 'pit guard', second: true, re: /^(?<d>.+?) turns aside another of your blows with (?:his|her|its|their) other forearm\.$/, attacker: 'You' },           // [owner]
+];
+
+/** "You" for the player; a leading article is dropped so "A gnome" and a damage target "gnome" agree. */
+export function canonActor(name: string): string {
+  const n = name.trim().replace(/[.!]+$/, '');
+  if (/^you$/i.test(n)) return 'You';
+  return n.replace(/^(?:an?|the)\s+/i, '');
+}
+
+/**
+ * Parse a line that reports an avoided attack. Returns the defender and attacker (canonical
+ * names; '?' when the line does not say) or null when the line is not a defence.
+ */
+export function parseDefenceLine(line: string): (DefenceInfo & { defender: string; attacker: string }) | null {
+  if (line.length > 400) return null;
+  const plain = stripAnsi(line).replace(/[\r\n]+$/, '').replace(ROOM_PREFIX_RE, '').trim();
+  for (const rule of DEFENCE_RULES) {
+    const m = rule.re.exec(plain);
+    if (!m) continue;
+    const g = m.groups ?? {};
+    return {
+      kind: rule.kind,
+      ...(rule.second ? { second: true } : {}),
+      defender: rule.defender ?? canonActor(g.d),
+      attacker: rule.attacker ?? (g.a ? canonActor(g.a) : '?'),
+    };
+  }
+  return null;
+}
+
+/** The defence on a line as a DmgEvent (source = attacker, target = defender, value 0), or null. */
+export function parseDefenceEvent(line: string): DmgEvent | null {
+  const d = parseDefenceLine(line);
+  if (!d) return null;
+  return {
+    source: d.attacker,
+    target: d.defender,
+    key: d.kind,
+    value: 0,
+    defence: { kind: d.kind, ...(d.second ? { second: true } : {}) },
+  };
+}
+
 // ─── Terminal color constants ─────────────────────────────────────────────────
 const R       = '\x1b[0m';
 const CYAN    = '\x1b[0;36m';
@@ -183,6 +288,8 @@ export interface DmgEvent {
   target: string;
   key: string;
   value: number; // 0 = miss
+  /** Set for an avoided attack (see parseDefenceEvent): not a hit and not a miss. */
+  defence?: DefenceInfo;
 }
 
 export interface TargetAgg {
@@ -205,6 +312,7 @@ function newAgg(): ActorAgg {
 export function eventsToActorMap(events: DmgEvent[]): Map<string, ActorAgg> {
   const map = new Map<string, ActorAgg>();
   for (const ev of events) {
+    if (ev.defence) continue; // an avoided attack is neither a hit nor a miss
     const src = ev.source || '?';
     let a = map.get(src);
     if (!a) { a = newAgg(); map.set(src, a); }
@@ -221,6 +329,145 @@ export function eventsToActorMap(events: DmgEvent[]): Map<string, ActorAgg> {
     }
   }
   return map;
+}
+
+// ─── Defence statistics ────────────────────────────────────────────────────────
+
+export interface DefenceRow {
+  defender: string;
+  /** Who was attacking; '?' when defences were seen but the attacker cannot be named. */
+  attacker: string;
+  /** Every defence, all kinds. */
+  defended: number;
+  byKind: Record<DefenceKind, number>;
+  /** Pit guard defences made by the second forearm (already included in defended / byKind). */
+  secondArm: number;
+  /** Damage lines from this attacker that landed on this defender. */
+  hitsTaken: number;
+  /** Attacks from this attacker that missed outright (never reached a defence). */
+  missesAgainst: number;
+  /** Defences whose attacker the line did not name, attributed here because only one attacker fits. */
+  inferred: number;
+}
+
+function emptyKindCounts(): Record<DefenceKind, number> {
+  return { dodge: 0, parry: 0, 'shield block': 0, 'danger sense': 0, slip: 0, 'pit guard': 0 };
+}
+
+function newDefenceRow(defender: string, attacker: string): DefenceRow {
+  return {
+    defender, attacker, defended: 0, byKind: emptyKindCounts(), secondArm: 0,
+    hitsTaken: 0, missesAgainst: 0, inferred: 0,
+  };
+}
+
+/**
+ * Defence tally per defender-versus-attacker pair from a mixed event list.
+ *
+ * Rate = defended ÷ (defended + hitsTaken): of the attacks that were not an outright miss, how many
+ * did the defender turn aside. Misses are reported beside it, not in it, because a miss is the
+ * attacker failing, not the defender succeeding.
+ *
+ * Why pairs: the game only shows a defence to the people in the fight, so a defence is visible only
+ * when You are the defender or the attacker. Pooling every damage line aimed at a mob (weapon procs,
+ * a steed's bites, other players) would swamp the denominator with attacks whose defences are never
+ * shown; over the 2026-11/12 corpus that read a thread vendor's dodge rate as 2.7% instead of 5.2%.
+ *
+ * A defence line that names no attacker (danger sense) is attributed to the defender's only named
+ * attacker, if there is exactly one (a duel); otherwise it is kept on a '?' row.
+ * Rows are ordered by attacks faced, most first.
+ */
+export function computeDefenceStats(events: DmgEvent[]): DefenceRow[] {
+  const rows = new Map<string, DefenceRow>();
+  const rowFor = (defender: string, attacker: string): DefenceRow => {
+    const key = `${defender.toLowerCase()}\u0000${attacker.toLowerCase()}`;
+    let r = rows.get(key);
+    if (!r) { r = newDefenceRow(defender, attacker); rows.set(key, r); }
+    return r;
+  };
+  const record = (r: DefenceRow, d: DefenceInfo) => {
+    r.defended++;
+    r.byKind[d.kind]++;
+    if (d.second) r.secondArm++;
+  };
+  const unnamed: { defender: string; info: DefenceInfo }[] = [];
+  for (const ev of events) {
+    const defender = canonActor(ev.target);
+    if (!defender || defender === '?') continue;
+    const attacker = canonActor(ev.source || '?');
+    if (ev.defence) {
+      if (attacker === '?') unnamed.push({ defender, info: ev.defence });
+      else record(rowFor(defender, attacker), ev.defence);
+    } else if (attacker !== '?') {
+      const r = rowFor(defender, attacker);
+      if (ev.value > 0) r.hitsTaken++; else r.missesAgainst++;
+    }
+  }
+  for (const u of unnamed) {
+    const named = [...rows.values()].filter(r => r.defender.toLowerCase() === u.defender.toLowerCase() && r.attacker !== '?');
+    if (named.length === 1) { record(named[0], u.info); named[0].inferred++; }
+    else record(rowFor(u.defender, '?'), u.info);
+  }
+  const faced = (r: DefenceRow) => r.defended + r.hitsTaken + r.missesAgainst;
+  return [...rows.values()].sort((a, b) =>
+    faced(b) - faced(a) || a.defender.localeCompare(b.defender) || a.attacker.localeCompare(b.attacker));
+}
+
+/** A pair is worth reporting when the game would have shown its defences: You are in it, or one was seen. */
+function visibleRow(r: DefenceRow): boolean {
+  return r.defended > 0 || r.defender === 'You' || r.attacker === 'You';
+}
+
+function pct(n: number, d: number): string {
+  return d > 0 ? `${(Math.round((n / d) * 1000) / 10).toFixed(1)}%` : '–';
+}
+
+function kindBreakdown(r: Pick<DefenceRow, 'byKind' | 'secondArm'>, denom: number, withPct: boolean): string {
+  return DEFENCE_KINDS
+    .filter(k => r.byKind[k] > 0)
+    .map(k => {
+      const extra = k === 'pit guard' && r.secondArm > 0 ? ` (${r.secondArm} 2nd arm)` : '';
+      return `${k} ${r.byKind[k]}${withPct ? ` (${pct(r.byKind[k], denom)})` : ''}${extra}`;
+    })
+    .join(` ${GRAY}·${R} `);
+}
+
+/**
+ * Defence section for a round or fight summary. Empty when the events hold no defence at all,
+ * so summaries of logs without defences are unchanged.
+ */
+export function buildDefenceLines(events: DmgEvent[], detail: 'round' | 'fight'): string[] {
+  if (!events.some(e => e.defence)) return [];
+  const rows = computeDefenceStats(events).filter(visibleRow);
+  const lines: string[] = [];
+  lines.push(detail === 'fight'
+    ? `  ${GRAY}Defences · rate = defended ÷ (defended + hit); misses shown apart${R}`
+    : `  ${GRAY}Defences${R}`);
+  const total = newDefenceRow('All', '*');
+  for (const r of rows) {
+    const denom = r.defended + r.hitsTaken;
+    total.defended += r.defended; total.hitsTaken += r.hitsTaken; total.missesAgainst += r.missesAgainst;
+    total.secondArm += r.secondArm;
+    for (const k of DEFENCE_KINDS) total.byKind[k] += r.byKind[k];
+    const kinds = kindBreakdown(r, denom, detail === 'fight');
+    const who = r.attacker === '?' ? `${MAGENTA}${r.defender}${R} ${GRAY}vs unnamed attacker${R}`
+      : `${MAGENTA}${r.defender}${R} ${GRAY}vs${R} ${r.attacker}`;
+    lines.push(
+      `    ${who}: ${r.defended}/${denom} defended ${GRAY}(${pct(r.defended, denom)})${R}` +
+      `  ${GRAY}${r.hitsTaken} hit · ${r.missesAgainst} missed${R}` +
+      (kinds ? `  ${kinds}` : ''),
+    );
+  }
+  if (detail === 'fight' && rows.length > 1) {
+    const denom = total.defended + total.hitsTaken;
+    const kinds = kindBreakdown(total, denom, true);
+    lines.push(
+      `    ${YELLOW}All defenders${R}: ${total.defended}/${denom} defended ${GRAY}(${pct(total.defended, denom)})${R}` +
+      `  ${GRAY}${total.hitsTaken} hit · ${total.missesAgainst} missed${R}` +
+      (kinds ? `  ${kinds}` : ''),
+    );
+  }
+  return lines;
 }
 
 // ─── Summary line builders ─────────────────────────────────────────────────────
@@ -247,8 +494,10 @@ function typeString(types: Map<string, { count: number; value: number }>): strin
     .join(', ');
 }
 
-export function buildRoundSummaryLines(events: DmgEvent[]): string[] {
-  if (events.length === 0) return [];
+export function buildRoundSummaryLines(allEvents: DmgEvent[]): string[] {
+  if (allEvents.length === 0) return [];
+  const events = allEvents.filter(e => !e.defence);
+  const defenceLines = buildDefenceLines(allEvents, 'round');
 
   // Aggregate: source → target → stats
   const bySource = new Map<string, SourceGroup>();
@@ -296,7 +545,8 @@ export function buildRoundSummaryLines(events: DmgEvent[]): string[] {
     }
   }
 
-  lines.push(`  Round total: ${dmgColor(roundTotal)}${fmt1(roundTotal)}${R}`);
+  lines.push(...defenceLines);
+  if (events.length > 0) lines.push(`  Round total: ${dmgColor(roundTotal)}${fmt1(roundTotal)}${R}`);
   lines.push(`${CYAN}───────────────────────────────────────${R}`);
   return lines;
 }
@@ -325,10 +575,13 @@ export function buildFightSummaryLines(allEvents: DmgEvent[]): string[] {
     }
   }
   lines.push(`  ${GRAY}─────────────────────────────────────${R}`);
-  lines.push(
-    `  Total: ${dmgColor(totalDmg)}${fmt1(totalDmg)}${R} dmg` +
-    `  ${GRAY}·${R}  ${totalHits} hits  ${GRAY}·${R}  ${totalMisses} misses`
-  );
+  if (actorMap.size > 0) {
+    lines.push(
+      `  Total: ${dmgColor(totalDmg)}${fmt1(totalDmg)}${R} dmg` +
+      `  ${GRAY}·${R}  ${totalHits} hits  ${GRAY}·${R}  ${totalMisses} misses`
+    );
+  }
+  lines.push(...buildDefenceLines(allEvents, 'fight'));
   lines.push(`${BCYAN}═══════════════════════════════════════${R}`);
   return lines;
 }

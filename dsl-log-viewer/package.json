@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "clean-jsonl": "node scripts/build-clean-jsonl.mjs"
+    "clean-jsonl": "node scripts/build-clean-jsonl.mjs",
+    "test": "node --test test/"
   },
   "dependencies": {
     "@xterm/addon-fit": "^0.10.0",

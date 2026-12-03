@@ -6,7 +6,7 @@ import "@xterm/xterm/css/xterm.css";
 import {
   buildFightSummaryLines, buildRoundSummaryLines,
   dmgColor, fmt1, ansiToHtml, buildHtmlPage, stripAnsi,
-  parseDmgLine, dmgSource, dmgTarget, dmgAnnotation,
+  parseDmgLine, parseDefenceEvent, dmgSource, dmgTarget, dmgAnnotation,
   type DmgEvent,
 } from "../damageParser";
 
@@ -382,6 +382,7 @@ const LogPlaybackXterm: FC = () => {
           const content = line.replace(/[\r\n]+$/, '');
           const suffix  = line.slice(content.length);
           const dmg = parseDmgLine(content);
+          const def = dmg ? null : parseDefenceEvent(content);
           if (dmg) {
             const plain = stripAnsi(content);
             roundEvents.push({
@@ -392,6 +393,7 @@ const LogPlaybackXterm: FC = () => {
             hadRoundDmg = true; lastDmgTs = curTs;
             t.write(content + (!skipAll && !skipInline ? dmgAnnotation(dmg.value) : '') + suffix);
           } else {
+            if (def) { roundEvents.push(def); hadRoundDmg = true; lastDmgTs = curTs; }
             t.write(line);
           }
           pos = lineEnd; if (nl === -1) break;
@@ -527,6 +529,7 @@ const LogPlaybackXterm: FC = () => {
         const curTs = e.ts.getTime();
         for (const rawLine of recordLines(e.message ?? "")) {
           const dmg = parseDmgLine(rawLine);
+          const def = dmg ? null : parseDefenceEvent(rawLine);
           if (dmg) {
             const plain = stripAnsi(rawLine);
             roundEvents.push({
@@ -537,6 +540,7 @@ const LogPlaybackXterm: FC = () => {
             hadRoundDmg = true; lastDmgTs = curTs;
             lines.push(rawLine + (!skipAll && !skipInline ? dmgAnnotation(dmg.value) : ''));
           } else {
+            if (def) { roundEvents.push(def); hadRoundDmg = true; lastDmgTs = curTs; }
             lines.push(rawLine);
           }
         }
@@ -762,6 +766,7 @@ const LogPlaybackXterm: FC = () => {
           const content = line.replace(/[\r\n]+$/, '');
           const suffix  = line.slice(content.length);
           const dmg = parseDmgLine(content);
+          const def = dmg ? null : parseDefenceEvent(content);
           if (dmg) {
             const plain = stripAnsi(content);
             rawRoundEventsRef.current.push({
@@ -775,6 +780,13 @@ const LogPlaybackXterm: FC = () => {
             fightFlushedByTimerRef.current = false;
             term.current?.write(content + (!skipAll && !skipInline ? dmgAnnotation(dmg.value) : '') + suffix);
           } else {
+            if (def) {
+              rawRoundEventsRef.current.push(def);
+              rawHadRoundDmgRef.current = true;
+              lastDamageTsRef.current = curTs;
+              nextFlushDeadlineRef.current = curTs + FIVE_MIN_MS;
+              fightFlushedByTimerRef.current = false;
+            }
             term.current?.write(line);
           }
           pos = lineEnd; if (nl === -1) break;
