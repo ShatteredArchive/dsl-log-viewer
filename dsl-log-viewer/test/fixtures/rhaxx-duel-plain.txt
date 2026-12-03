@@ -1,0 +1,1629 @@
+Rhaxx, Ogre Armsman versus Bronson, Yinn Pugilist
+
+* notes Rhaxx is just sittng there, intentionally, let me jab and test skills.
+
+
+Rhaxx yells 'Help!  I am being attacked by Bronson!'
+*** You are HOSTILE!! ***
+Your pierce hits Rhaxx.  V
+Rhaxx blocks your attack with a shield.
+Rhaxx dodges your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx parries your attack.
+Rhaxx has a few scratches. 
+
+<2027/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+jab
+
+Rhaxx parries your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx blocks your attack with a shield.
+Rhaxx parries your attack.
+Rhaxx parries your attack.
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+You catch Rhaxx's blow on your forearms.
+Rhaxx has a few scratches. 
+
+<2000/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+Rhaxx parries your jab.
+Your jab draws Rhaxx's guard high!
+Opening! You answer with uppercut.
+Rhaxx parries your uppercut.
+Rhaxx has a few scratches. 
+
+<2000/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+jab
+
+Your pierce injures Rhaxx.  V
+Your pierce wounds Rhaxx.  V
+Your pierce misses Rhaxx.
+Rhaxx parries your attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+Rhaxx has a few scratches. 
+
+<1981/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+Rhaxx blocks your jab with a shield.
+Rhaxx has a few scratches. 
+
+<1981/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+
+Rhaxx stops using "Nadrik's Honor".
+Rhaxx wields a half-moon hilted dagger.
+Rhaxx has a few scratches. 
+
+<1981/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+jab
+
+Rhaxx blocks your attack with a shield.
+Rhaxx blocks your attack with a shield.
+Rhaxx parries your attack.
+You catch Rhaxx's blow on your forearms.
+You dodge Rhaxx's attack.
+Rhaxx's magic decimates you!  V
+Rhaxx's magic decimates you!  V
+Rhaxx's magic decimates you!  V
+Rhaxx has a few scratches. 
+
+<1898/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+Rhaxx parries your jab.
+Rhaxx has a few scratches. 
+
+<1898/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+jab
+
+Rhaxx parries your attack.
+Your pierce injures Rhaxx.  V
+Rhaxx dodges your attack.
+Your pierce misses Rhaxx.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has a few scratches. 
+
+<1902/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+Rhaxx dodges your jab.
+Rhaxx has a few scratches. 
+
+<1902/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+TICK IN 5 SECONDS.
+
+Rhaxx stops using a sigil of the bleeding moon.
+Rhaxx has a few scratches. 
+
+<1902/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+jab
+
+Rhaxx blocks your attack with a shield.
+Your pierce misses Rhaxx.
+Your pierce hits Rhaxx.  V
+Rhaxx blocks your attack with a shield.
+You dodge Rhaxx's attack.
+Rhaxx's magic decimates you!  V
+You catch Rhaxx's blow on your forearms.
+Rhaxx has a few scratches. 
+
+<1875/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+Rhaxx parries your jab.
+Your jab draws Rhaxx's guard high!
+Opening! You answer with uppercut.
+Rhaxx blocks your uppercut with a shield.
+Rhaxx has a few scratches. 
+
+<1875/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+
+Rhaxx parries your attack.
+Rhaxx parries your attack.
+You get hit by Rhaxx's concealed dagger!
+Your pierce hits Rhaxx.  V
+Your pierce injures Rhaxx.  V
+Rhaxx parries your attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You catch Rhaxx's blow on your forearms.
+Rhaxx has a few scratches. 
+
+<1775/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+jab
+
+Rhaxx wears a sigil of the bleeding moon.
+Rhaxx has a few scratches. 
+
+<1775/2024hp 382/402m 267/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 1:30am>
+
+Rhaxx unsheaths a dagger of dark enchantment.
+Rhaxx has a few scratches. 
+
+<1795/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+Rhaxx parries your jab.
+Rhaxx has a few scratches. 
+
+<1795/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+
+Your pierce wounds Rhaxx.  V
+Rhaxx blocks your attack with a shield.
+Rhaxx parries your attack.
+Your pierce injures Rhaxx.  V
+Rhaxx's magic decimates you!  V
+You dodge Rhaxx's attack.
+Rhaxx's magic decimates you!  V
+Rhaxx has a few scratches. 
+
+<1748/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+pond
+You ponder.
+Rhaxx has a few scratches. 
+
+<1748/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+Rhaxx stops using a half-moon hilted dagger.
+Rhaxx has a few scratches. 
+
+<1748/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+
+Rhaxx blocks your attack with a shield.
+Your pierce injures Rhaxx.  V
+Your pierce injures Rhaxx.  V
+Rhaxx dodges your attack.
+You catch Rhaxx's blow on your forearms.
+Rhaxx's punch misses you.
+You dodge Rhaxx's attack.
+Rhaxx's punch mauls you.
+Rhaxx has a few scratches. 
+
+<1734/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+slip
+You watch for your opponent's next swing.
+Rhaxx has a few scratches. 
+
+<1734/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+
+Rhaxx blocks your attack with a shield.
+Your pierce injures Rhaxx.  V
+Rhaxx blocks your attack with a shield.
+Your pierce injures Rhaxx.  V
+You step clear of Rhaxx's swing.
+Opening! You answer with uppercut.
+Rhaxx dodges your uppercut.
+You dodge Rhaxx's attack.
+Rhaxx's punch mauls you.
+Rhaxx's punch mauls you.
+Rhaxx has a few scratches. 
+
+<1694/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+
+Rhaxx dodges your attack.
+Rhaxx dodges your attack.
+Your pierce injures Rhaxx.  V
+Your pierce hits Rhaxx.  V
+Rhaxx blocks your attack with a shield.
+Rhaxx's punch decimates you!
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx's punch mauls you.
+Rhaxx has a few scratches. 
+
+<1647/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+stance defensive
+You take a more defensive stance.
+Rhaxx has a few scratches. 
+
+<1647/2024hp 398/402m 298/406mv [Defensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+stance offensive
+You take a more offensive stance.
+Rhaxx has a few scratches. 
+
+<1647/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+
+Rhaxx blocks your attack with a shield.
+Your pierce misses Rhaxx.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx's punch mauls you.
+Rhaxx has a few scratches. 
+
+<1625/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+clinch
+You draw Rhaxx into a clinch. Neither of you can swing at the other next round.
+Rhaxx has a few scratches. 
+
+<1625/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+bash rha
+You slam into Rhaxx's body!
+Rhaxx is sent flying by the impact!
+Rhaxx has a few scratches. 
+
+<1625/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+
+Your pierce hits Rhaxx.  V
+Your pierce injures Rhaxx.  V
+Your pierce misses Rhaxx.
+You dodge Rhaxx's attack.
+Rhaxx's punch mauls you.
+You dodge Rhaxx's attack.
+Rhaxx's punch mauls you.
+Rhaxx has a few scratches. 
+
+<1584/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+
+Your pierce hits Rhaxx.  V
+Rhaxx dodges your attack.
+Rhaxx blocks your attack with a shield.
+Your pierce hits Rhaxx.  V
+Rhaxx's punch misses you.
+Rhaxx's punch mauls you.
+You catch Rhaxx's blow on your forearms.
+Rhaxx's punch mauls you.
+Rhaxx has some small wounds and bruises. 
+
+<1549/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+jab
+~
+Your pierce injures Rhaxx.  V
+Your pierce hits Rhaxx.  V
+Your pierce hits Rhaxx.  V
+Your pierce injures Rhaxx.  V
+Your pierce hits Rhaxx.  V
+Rhaxx's punch mauls you.
+Rhaxx's punch mauls you.
+Rhaxx has some small wounds and bruises. 
+
+<1515/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+
+Your pierce misses Rhaxx.
+Rhaxx dodges your attack.
+Your pierce injures Rhaxx.  V
+Rhaxx's punch wounds you.
+You dodge Rhaxx's attack.
+You catch Rhaxx's blow on your forearms.
+Rhaxx has some small wounds and bruises. 
+
+<1496/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+say stay armed
+You say 'stay armed'
+Rhaxx has some small wounds and bruises. 
+
+<1496/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+
+Rhaxx dodges your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx blocks your attack with a shield.
+You dodge Rhaxx's attack.
+Rhaxx's punch mauls you.
+You dodge Rhaxx's attack.
+Rhaxx's punch mauls you.
+Rhaxx has some small wounds and bruises. 
+
+<1452/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+
+Rhaxx dodges your attack.
+Your pierce hits Rhaxx.  V
+Rhaxx blocks your attack with a shield.
+Rhaxx blocks your attack with a shield.
+Rhaxx's punch decimates you!
+Rhaxx's punch mauls you.
+Rhaxx's punch misses you.
+You dodge Rhaxx's attack.
+Rhaxx has some small wounds and bruises. 
+
+<1407/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+
+Rhaxx wields "Nadrik's Honor".
+Rhaxx has some small wounds and bruises. 
+
+<1407/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+TICK IN 5 SECONDS.
+nod
+You nod.
+Rhaxx has some small wounds and bruises. 
+
+<1407/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+
+Rhaxx dodges your attack.
+Rhaxx parries your attack.
+Rhaxx dodges your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx's wrath misses you.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has some small wounds and bruises. 
+
+<1407/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+jab
+Rhaxx blocks your jab with a shield.
+Your jab draws Rhaxx's guard high!
+Opening! You answer with uppercut.
+Rhaxx blocks your uppercut with a shield.
+Rhaxx has some small wounds and bruises. 
+
+<1407/2024hp 398/402m 298/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:00am>
+jab
+
+You feel solid again.
+Rhaxx has some small wounds and bruises. 
+
+<1427/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+
+Rhaxx parries your attack.
+Rhaxx dodges your attack.
+Your pierce hits Rhaxx.  V
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has some small wounds and bruises. 
+
+<1430/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+~
+Rhaxx has some small wounds and bruises. 
+
+<1430/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+
+Your pierce injures Rhaxx.  V
+Rhaxx dodges your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+Rhaxx has some small wounds and bruises. 
+
+<1378/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+jab
+Your jab grazes Rhaxx.  V
+Your jab lands. Land one more on this foe once your counter is ready.
+Rhaxx has some small wounds and bruises. 
+
+<1380/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+
+Rhaxx dodges your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx blocks your attack with a shield.
+Your pierce hits Rhaxx.  V
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You catch Rhaxx's blow on your forearms.
+Rhaxx has some small wounds and bruises. 
+
+<1380/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+jab
+Your jab grazes Rhaxx.  V
+Opening! You answer with uppercut.
+Your uppercut injures Rhaxx.  V
+Your opponent is open for a BODYBLOW!
+~
+body
+Rhaxx has some small wounds and bruises. 
+
+<1385/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+
+Rhaxx blocks your attack with a shield.
+Your pierce injures Rhaxx.  V
+Your pierce injures Rhaxx.  V
+Rhaxx parries your attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has some small wounds and bruises. 
+
+<1389/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+Rhaxx has some small wounds and bruises. 
+
+<1389/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+Rhaxx dodges your body blow.
+Rhaxx has some small wounds and bruises. 
+
+<1389/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+
+Rhaxx blocks your attack with a shield.
+Rhaxx blocks your attack with a shield.
+Your pierce wounds Rhaxx.  V
+You dodge Rhaxx's attack.
+Rhaxx's wrath misses you.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has some small wounds and bruises. 
+
+<1392/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+tiger
+You prepare tiger strike.
+Rhaxx has some small wounds and bruises. 
+
+<1392/2024hp 402/402m 329/406mv [Offensive] [tiger strike: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+
+Rhaxx dodges your attack.
+Rhaxx blocks your attack with a shield.
+Your pierce hits Rhaxx.  V
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has some small wounds and bruises. 
+
+<1366/2024hp 402/402m 329/406mv [Offensive] [tiger strike: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+jab
+Rhaxx dodges your jab.
+Rhaxx has some small wounds and bruises. 
+
+<1366/2024hp 402/402m 329/406mv [Offensive] [tiger strike: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+
+Rhaxx blocks your attack with a shield.
+Rhaxx parries your attack.
+Rhaxx dodges your attack.
+Your pierce wounds Rhaxx.  V
+Rhaxx dodges your attack.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+Rhaxx has some small wounds and bruises. 
+
+<1340/2024hp 402/402m 329/406mv [Offensive] [tiger strike: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+slip
+You watch for your opponent's next swing.
+Rhaxx has some small wounds and bruises. 
+
+<1340/2024hp 402/402m 329/406mv [Offensive] [tiger strike: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+jab
+
+Rhaxx blocks your attack with a shield.
+Your pierce injures Rhaxx.  V
+You step clear of Rhaxx's swing.
+Opening! You answer with tiger strike.
+Your tiger strike hits Rhaxx.  V
+You spoil your opponent's next weapon swing.
+Your tiger strike spoils Rhaxx's weapon swing.
+Rhaxx's wrath decimates you!
+You are knocked to the ground by "Nadrik's Honor".
+Rhaxx has some small wounds and bruises. 
+
+<1316/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+Rhaxx blocks your jab with a shield.
+Rhaxx has some small wounds and bruises. 
+
+<1316/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+
+Rhaxx blocks your attack with a shield.
+Your pierce hits Rhaxx.  V
+Rhaxx blocks your attack with a shield.
+Rhaxx parries your attack.
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+Rhaxx has some small wounds and bruises. 
+
+<1293/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+
+Rhaxx dodges your attack.
+Rhaxx parries your attack.
+Rhaxx blocks your attack with a shield.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has some small wounds and bruises. 
+
+<1293/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+jab
+Rhaxx parries your jab.
+Rhaxx has some small wounds and bruises. 
+
+<1293/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+
+Your pierce injures Rhaxx.  V
+Your pierce injures Rhaxx.  V
+Your pierce injures Rhaxx.  V
+Rhaxx blocks your attack with a shield.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has some small wounds and bruises. 
+
+<1305/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+three
+You prepare three-inch punch.
+Rhaxx has some small wounds and bruises. 
+
+<1305/2024hp 402/402m 329/406mv [Offensive] [three-inch punch: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+
+Rhaxx parries your attack.
+Your pierce hits Rhaxx.  V
+Rhaxx parries your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx's wrath misses you.
+Rhaxx's wrath misses you.
+Rhaxx has quite a few wounds. 
+
+<1309/2024hp 402/402m 329/406mv [Offensive] [three-inch punch: ready]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+TICK IN 5 SECONDS.
+jab
+Rhaxx blocks your jab with a shield.
+Your jab draws Rhaxx's guard high!
+You set your feet for the three-inch punch.
+Rhaxx has quite a few wounds. 
+
+<1309/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 7 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+
+Your pierce injures Rhaxx.  V
+Rhaxx dodges your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has quite a few wounds. 
+
+<1282/2024hp 402/402m 329/406mv [Offensive] [uppercut: ready in 6 rounds]> 
+ <The Hall of Costs [NW]> Night Time 2:30am>
+bash
+
+Your three-inch punch wounds Rhaxx.  V
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+Rhaxx has quite a few wounds. 
+
+<1247/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 5 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+You slam into Rhaxx's body!
+Rhaxx has quite a few wounds. 
+
+<1247/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 5 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+
+Rhaxx blocks your attack with a shield.
+Your pierce injures Rhaxx.  V
+Your pierce injures Rhaxx.  V
+Rhaxx dodges your attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has quite a few wounds. 
+
+<1253/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 4 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+jab
+
+Rhaxx dodges your attack.
+Rhaxx parries your attack.
+Your pierce hits Rhaxx.  V
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has quite a few wounds. 
+
+<1257/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+
+Rhaxx dodges your attack.
+Your pierce injures Rhaxx.  V
+Rhaxx parries your attack.
+Your pierce injures Rhaxx.  V
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+Rhaxx has quite a few wounds. 
+
+<1213/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+Rhaxx blocks your jab with a shield.
+Rhaxx has quite a few wounds. 
+
+<1213/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+jab
+
+Rhaxx dodges your attack.
+Rhaxx dodges your attack.
+Rhaxx dodges your attack.
+Your pierce misses Rhaxx.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+Rhaxx has quite a few wounds. 
+
+<1186/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+Rhaxx dodges your jab.
+Rhaxx has quite a few wounds. 
+
+<1186/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+jab
+
+Your pierce wounds Rhaxx.  V
+Your pierce hits Rhaxx.  V
+Rhaxx blocks your attack with a shield.
+Rhaxx dodges your attack.
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has quite a few wounds. 
+
+<1166/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+Rhaxx parries your jab.
+Your jab draws Rhaxx's guard high!
+Opening! You answer with uppercut.
+Rhaxx blocks your uppercut with a shield.
+Rhaxx has quite a few wounds. 
+
+<1166/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+
+Rhaxx parries your attack.
+Rhaxx dodges your attack.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+Rhaxx's wrath decimates you!
+Rhaxx has quite a few wounds. 
+
+<1112/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+
+Rhaxx blocks your attack with a shield.
+Rhaxx dodges your attack.
+Rhaxx dodges your attack.
+You dodge Rhaxx's attack.
+You catch Rhaxx's blow on your forearms.
+Rhaxx's wrath decimates you!
+Rhaxx has quite a few wounds. 
+
+<1085/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+fishh
+You prepare fishhook.
+Rhaxx has quite a few wounds. 
+
+<1085/2024hp 402/402m 373/406mv [Offensive] [fishhook: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+
+Rhaxx dodges your attack.
+Your pierce misses Rhaxx.
+Your pierce hits Rhaxx.  V
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has quite a few wounds. 
+
+<1085/2024hp 402/402m 373/406mv [Offensive] [fishhook: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+slip
+You watch for your opponent's next swing.
+Rhaxx has quite a few wounds. 
+
+<1085/2024hp 402/402m 373/406mv [Offensive] [fishhook: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+
+Rhaxx parries your attack.
+Rhaxx parries your attack.
+Rhaxx parries your attack.
+Your pierce injures Rhaxx.  V
+You step clear of Rhaxx's swing.
+Opening! You answer with fishhook.
+Rhaxx blocks your fishhook with a shield.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has quite a few wounds. 
+
+<1085/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+
+Your pierce hits Rhaxx.  V
+Rhaxx parries your attack.
+Your pierce misses Rhaxx.
+Rhaxx parries your attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has quite a few wounds. 
+
+<1089/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+jab
+Your jab misses Rhaxx.
+Rhaxx has quite a few wounds. 
+
+<1089/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+
+Rhaxx says 'No can strip you'
+Rhaxx has quite a few wounds. 
+
+<1089/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+
+Rhaxx parries your attack.
+Rhaxx parries your attack.
+Rhaxx dodges your attack.
+Rhaxx parries your attack.
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+Rhaxx has quite a few wounds. 
+
+<1062/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+jab
+Rhaxx dodges your jab.
+Rhaxx has quite a few wounds. 
+
+<1062/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+TICK IN 5 SECONDS.
+
+Rhaxx blocks your attack with a shield.
+Rhaxx parries your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx blocks your attack with a shield.
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has quite a few wounds. 
+
+<1035/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+jab
+Rhaxx dodges your jab.
+Rhaxx has quite a few wounds. 
+
+<1035/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+
+Your pierce injures Rhaxx.  V
+Rhaxx blocks your attack with a shield.
+Your pierce hits Rhaxx.  V
+Rhaxx parries your attack.
+Rhaxx dodges your attack.
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+Rhaxx's wrath misses you.
+Rhaxx has quite a few wounds. 
+
+<1015/2024hp 402/402m 373/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:00am>
+jab
+
+Rhaxx tries to disarm you, but fails.
+Rhaxx has quite a few wounds. 
+
+<1038/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+Rhaxx dodges your jab.
+Rhaxx has quite a few wounds. 
+
+<1038/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Your pierce injures Rhaxx.  V
+Your pierce wounds Rhaxx.  V
+Rhaxx parries your attack.
+Rhaxx dodges your attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has quite a few wounds. 
+
+<1044/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+jab
+Rhaxx dodges your jab.
+Rhaxx has quite a few wounds. 
+
+<1044/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Rhaxx parries your attack.
+Your pierce hits Rhaxx.  V
+Rhaxx blocks your attack with a shield.
+Rhaxx dodges your attack.
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has quite a few wounds. 
+
+<1018/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+jab
+
+Rhaxx tries to disarm you, but fails.
+Rhaxx has quite a few wounds. 
+
+<1018/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+Your jab hits Rhaxx.  V
+Your first jab lands. Land one more for an opening.
+Rhaxx has quite a few wounds. 
+
+<1020/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Your pierce wounds Rhaxx.  V
+Rhaxx parries your attack.
+Rhaxx blocks your attack with a shield.
+Your pierce injures Rhaxx.  V
+Your pierce hits Rhaxx.  V
+Rhaxx's wrath decimates you!
+You catch Rhaxx's blow on your forearms.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+Rhaxx has quite a few wounds. 
+
+<975/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Rhaxx dodges your attack.
+Rhaxx blocks your attack with a shield.
+Your pierce wounds Rhaxx.  V
+You catch Rhaxx's blow on your forearms.
+Rhaxx's wrath decimates you!
+You turn aside another blow from Rhaxx with your other forearm.
+Rhaxx's wrath decimates you!
+Rhaxx has quite a few wounds. 
+
+<925/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+say You are dodging my jabs
+You say 'You are dodging my jabs'
+Rhaxx has quite a few wounds. 
+
+<925/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+say hahaha
+You say 'hahaha'
+Rhaxx has quite a few wounds. 
+
+<925/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Rhaxx blocks your attack with a shield.
+Your pierce hits Rhaxx.  V
+Your pierce hits Rhaxx.  V
+Rhaxx dodges your attack.
+Rhaxx dodges your attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+Rhaxx has quite a few wounds. 
+
+<901/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+jab
+Rhaxx blocks your jab with a shield.
+Your jab draws Rhaxx's guard high!
+Opening! You answer with uppercut.
+Your uppercut injures Rhaxx.  V
+Your opponent is open for a BODYBLOW!
+~
+body
+Rhaxx has quite a few wounds. 
+
+<905/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Your pierce injures Rhaxx.  V
+Rhaxx parries your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx blocks your attack with a shield.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+Rhaxx has quite a few wounds. 
+
+<855/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+Rhaxx has quite a few wounds. 
+
+<855/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+Rhaxx parries your body blow.
+Rhaxx has quite a few wounds. 
+
+<855/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Your pierce hits Rhaxx.  V
+Rhaxx parries your attack.
+Your pierce injures Rhaxx.  V
+Your pierce injures Rhaxx.  V
+Rhaxx's wrath decimates you!
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+Rhaxx has quite a few wounds. 
+
+<781/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Rhaxx tries to disarm you, but fails.
+Rhaxx has quite a few wounds. 
+
+<781/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Rhaxx blocks your attack with a shield.
+Your pierce injures Rhaxx.  V
+Rhaxx dodges your attack.
+Rhaxx parries your attack.
+Rhaxx's wrath decimates you!
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+Rhaxx's wrath decimates you!
+You catch Rhaxx's blow on your forearms.
+Rhaxx has quite a few wounds. 
+
+<705/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+jab
+Rhaxx blocks your jab with a shield.
+Your jab draws Rhaxx's guard high!
+Opening! You answer with uppercut.
+Your uppercut wounds Rhaxx.  V
+Your opponent is open for a BODYBLOW!
+~
+body
+Rhaxx has quite a few wounds. 
+
+<709/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Your pierce injures Rhaxx.  V
+Rhaxx dodges your attack.
+Rhaxx parries your attack.
+Your pierce hits Rhaxx.  V
+Rhaxx's wrath decimates you!
+Rhaxx's wrath decimates you!
+Rhaxx has quite a few wounds. 
+
+<664/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Rhaxx tries to disarm you, but fails.
+Rhaxx has quite a few wounds. 
+
+<664/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+Rhaxx has quite a few wounds. 
+
+<664/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+Rhaxx dodges your body blow.
+Rhaxx has quite a few wounds. 
+
+<664/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Terri clan gossips 'Cgoss'
+Rhaxx has quite a few wounds. 
+
+<664/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Rhaxx blocks your attack with a shield.
+Rhaxx blocks your attack with a shield.
+Rhaxx blocks your attack with a shield.
+Your pierce wounds Rhaxx.  V
+Rhaxx's wrath misses you.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You catch Rhaxx's blow on your forearms.
+Rhaxx has quite a few wounds. 
+
+<668/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+bash
+You slam into Rhaxx's body!
+Rhaxx is sent flying by the impact!
+Rhaxx has quite a few wounds. 
+
+<668/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Your pierce injures Rhaxx.  V
+Rhaxx parries your attack.
+Your pierce hits Rhaxx.  V
+Rhaxx blocks your attack with a shield.
+You catch Rhaxx's blow on your forearms.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+You are knocked to the ground by "Nadrik's Honor".
+Rhaxx has quite a few wounds. 
+
+<644/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Terri clan gossips 'Mt'
+Rhaxx has quite a few wounds. 
+
+<644/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+jab
+
+Rhaxx blocks your attack with a shield.
+Rhaxx parries your attack.
+Rhaxx blocks your attack with a shield.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+Rhaxx's wrath misses you.
+Rhaxx's wrath decimates you!
+Rhaxx's wrath decimates you!
+Rhaxx has quite a few wounds. 
+
+<566/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+TICK IN 5 SECONDS.
+Rhaxx parries your jab.
+Your jab draws Rhaxx's guard high!
+Opening! You answer with uppercut.
+Your uppercut injures Rhaxx.  V
+Your opponent is open for a BODYBLOW!
+~
+body
+Rhaxx has quite a few wounds. 
+
+<566/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Rhaxx blocks your attack with a shield.
+Rhaxx dodges your attack.
+Rhaxx dodges your attack.
+Rhaxx blocks your attack with a shield.
+You catch Rhaxx's blow on your forearms.
+You dodge Rhaxx's attack.
+Rhaxx has quite a few wounds. 
+
+<566/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+Rhaxx tries to disarm you, but fails.
+Rhaxx has quite a few wounds. 
+
+<566/2024hp 402/402m 404/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 3:30am>
+
+The white aura around your body fades.
+SANC DOWN SANC DOWN SANC DOWN OH DEAR GOD MAN YOUR SANC IS DOWN!
+SANC DOWN SANC DOWN SANC DOWN OH DEAR GOD MAN YOUR SANC IS DOWN!
+SANC DOWN SANC DOWN SANC DOWN OH DEAR GOD MAN YOUR SANC IS DOWN!
+Rhaxx has quite a few wounds. 
+
+<583/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+Rhaxx has quite a few wounds. 
+
+<583/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+Your body blow injures Rhaxx.  V
+Your body blow lowers Rhaxx's guard for your next punch.
+Rhaxx has quite a few wounds. 
+
+<583/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+
+Your pierce wounds Rhaxx.  V
+Your pierce injures Rhaxx.  V
+Rhaxx blocks your attack with a shield.
+You dodge Rhaxx's attack.
+You catch Rhaxx's blow on your forearms.
+Rhaxx's wrath MANGLES you!
+You dodge Rhaxx's attack.
+Rhaxx has some big nasty wounds and scratches. 
+
+<529/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+~
+quaff sanc
+quaff divine
+quaff glist
+jab
+Rhaxx dodges your attack.
+Your pierce misses Rhaxx.
+Rhaxx dodges your attack.
+Rhaxx dodges your attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx's wrath misses you.
+You dodge Rhaxx's attack.
+Rhaxx's wrath MANGLES you!
+You sure are BLEEDING!
+Rhaxx has some big nasty wounds and scratches. 
+
+<476/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+You do not have that potion.
+Rhaxx has some big nasty wounds and scratches. 
+
+<476/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+You quaff a potion of divine protection.
+You are surrounded by a white aura.
+Your skin turns to stone.
+You feel someone protecting you.
+Rhaxx has some big nasty wounds and scratches. 
+
+<476/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+
+Rhaxx blocks your attack with a shield.
+Rhaxx dodges your attack.
+Your pierce injures Rhaxx.  V
+Your pierce misses Rhaxx.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+Rhaxx has some big nasty wounds and scratches. 
+
+<428/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+You do not have that potion.
+Rhaxx has some big nasty wounds and scratches. 
+
+<428/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+Rhaxx blocks your jab with a shield.
+Your jab draws Rhaxx's guard high!
+Opening! You answer with uppercut.
+Rhaxx dodges your uppercut.
+Rhaxx has some big nasty wounds and scratches. 
+
+<428/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+
+Rhaxx blocks your attack with a shield.
+Rhaxx dodges your attack.
+Rhaxx dodges your attack.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+You dodge Rhaxx's attack.
+Rhaxx has some big nasty wounds and scratches. 
+
+<401/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+jab
+Your jab misses Rhaxx.
+Rhaxx has some big nasty wounds and scratches. 
+
+<401/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+
+Rhaxx parries your attack.
+Rhaxx dodges your attack.
+Your pierce misses Rhaxx.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has some big nasty wounds and scratches. 
+
+<374/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+
+Rhaxx blocks your attack with a shield.
+Your pierce misses Rhaxx.
+Rhaxx blocks your attack with a shield.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has some big nasty wounds and scratches. 
+
+<374/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+jab
+Rhaxx parries your jab.
+Your jab draws Rhaxx's guard high!
+Opening! You answer with uppercut.
+Rhaxx dodges your uppercut.
+Rhaxx has some big nasty wounds and scratches. 
+
+<374/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+
+Rhaxx parries your attack.
+Your pierce injures Rhaxx.  V
+Rhaxx blocks your attack with a shield.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+You dodge Rhaxx's attack.
+You catch Rhaxx's blow on your forearms.
+Rhaxx has some big nasty wounds and scratches. 
+
+<349/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+jab
+Rhaxx parries your jab.
+Rhaxx has some big nasty wounds and scratches. 
+
+<349/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+
+Rhaxx parries your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx blocks your attack with a shield.
+You dodge Rhaxx's attack.
+Rhaxx's wrath misses you.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+You sure are BLEEDING!
+You are knocked to the ground by "Nadrik's Honor".
+Rhaxx has some big nasty wounds and scratches. 
+
+<321/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+
+Rhaxx tries to disarm you, but fails.
+Rhaxx has some big nasty wounds and scratches. 
+
+<321/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+
+Rhaxx blocks your attack with a shield.
+Your pierce injures Rhaxx.  V
+Rhaxx dodges your attack.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has some big nasty wounds and scratches. 
+
+<300/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+fishh
+You prepare fishhook.
+Rhaxx has some big nasty wounds and scratches. 
+
+<300/2024hp 402/402m 406/406mv [Offensive] [fishhook: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+slip
+You watch for your opponent's next swing.
+Rhaxx has some big nasty wounds and scratches. 
+
+<300/2024hp 402/402m 406/406mv [Offensive] [fishhook: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+
+Rhaxx parries your attack.
+Your pierce injures Rhaxx.  V
+Your pierce hits Rhaxx.  V
+Rhaxx parries your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has some big nasty wounds and scratches. 
+
+<277/2024hp 402/402m 406/406mv [Offensive] [fishhook: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+
+Rhaxx parries your attack.
+Rhaxx parries your attack.
+Rhaxx blocks your attack with a shield.
+You catch Rhaxx's blow on your forearms.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+You dodge Rhaxx's attack.
+Rhaxx has some big nasty wounds and scratches. 
+
+<250/2024hp 402/402m 406/406mv [Offensive] [fishhook: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+jab
+Rhaxx dodges your jab.
+Rhaxx has some big nasty wounds and scratches. 
+
+<250/2024hp 402/402m 406/406mv [Offensive] [fishhook: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+
+Rhaxx dodges your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx parries your attack.
+Your pierce wounds Rhaxx.  V
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+You sure are BLEEDING!
+You are knocked to the ground by "Nadrik's Honor".
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+You sure are BLEEDING!
+You are knocked to the ground by "Nadrik's Honor".
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+Rhaxx has some big nasty wounds and scratches. 
+
+<162/2024hp 402/402m 406/406mv [Offensive] [fishhook: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+TICK IN 5 SECONDS.
+jab
+Rhaxx parries your jab.
+Your jab draws Rhaxx's guard high!
+Opening! You answer with fishhook.
+Your fishhook hits Rhaxx.  V
+You disrupt your opponent's concentration.
+Rhaxx has some big nasty wounds and scratches. 
+
+<163/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+
+Your pierce misses Rhaxx.
+Rhaxx blocks your attack with a shield.
+Your pierce hits Rhaxx.  V
+You catch Rhaxx's blow on your forearms.
+Rhaxx's wrath misses you.
+You dodge Rhaxx's attack.
+Rhaxx's wrath mauls you.
+You sure are BLEEDING!
+Rhaxx has some big nasty wounds and scratches. 
+
+<140/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+bash
+You slam into Rhaxx's body!
+Rhaxx has some big nasty wounds and scratches. 
+
+<140/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:00am>
+
+Rhaxx dodges your attack.
+Rhaxx parries your attack.
+You catch Rhaxx's blow on your forearms.
+You turn aside another blow from Rhaxx with your other forearm.
+Rhaxx has some big nasty wounds and scratches. 
+
+<147/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+
+Rhaxx parries your attack.
+Rhaxx dodges your attack.
+Rhaxx dodges your attack.
+Rhaxx parries your attack.
+Your pierce mauls Rhaxx.  V
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has some big nasty wounds and scratches. 
+
+<124/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+jab
+
+Rhaxx blocks your attack with a shield.
+Rhaxx blocks your attack with a shield.
+Rhaxx blocks your attack with a shield.
+Rhaxx dodges your attack.
+Rhaxx dodges your attack.
+You catch Rhaxx's blow on your forearms.
+You dodge Rhaxx's attack.
+Rhaxx has some big nasty wounds and scratches. 
+
+<124/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+Rhaxx blocks your jab with a shield.
+Your jab draws Rhaxx's guard high!
+Opening! You answer with uppercut.
+Your uppercut devastates Rhaxx!  V
+Your opponent is open for a BODYBLOW!
+~
+body
+Rhaxx has some big nasty wounds and scratches. 
+
+<129/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 3 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+
+Your pierce decimates Rhaxx!  V
+Rhaxx parries your attack.
+Your pierce decimates Rhaxx!  V
+Rhaxx parries your attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+You dodge Rhaxx's attack.
+Rhaxx has some big nasty wounds and scratches. 
+
+<107/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+
+Rhaxx tries to disarm you, but fails.
+Rhaxx has some big nasty wounds and scratches. 
+
+<107/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+
+Your pierce misses Rhaxx.
+Rhaxx blocks your attack with a shield.
+Rhaxx parries your attack.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You catch Rhaxx's blow on your forearms.
+Rhaxx has some big nasty wounds and scratches. 
+
+<80/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+Rhaxx has some big nasty wounds and scratches. 
+
+<80/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+Rhaxx dodges your body blow.
+Rhaxx has some big nasty wounds and scratches. 
+
+<80/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+jab
+
+Your pierce mauls Rhaxx.  V
+Your pierce misses Rhaxx.
+Rhaxx parries your attack.
+Your pierce misses Rhaxx.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+Rhaxx has some big nasty wounds and scratches. 
+
+<55/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+
+Rhaxx tries to disarm you, but fails.
+Your jab injures Rhaxx.  V
+Your first jab lands. Land one more for an opening.
+Rhaxx has some big nasty wounds and scratches. 
+
+<56/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+
+Rhaxx parries your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx parries your attack.
+Rhaxx blocks your attack with a shield.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You catch Rhaxx's blow on your forearms.
+You dodge Rhaxx's attack.
+Rhaxx has some big nasty wounds and scratches. 
+
+<56/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+jab
+Rhaxx parries your jab.
+Your jab draws Rhaxx's guard high!
+Opening! You answer with uppercut.
+Your uppercut misses Rhaxx.
+Rhaxx parries your attack.
+Rhaxx parries your attack.
+Your pierce misses Rhaxx.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+You catch Rhaxx's blow on your forearms.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+Rhaxx has some big nasty wounds and scratches. 
+
+<30/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+
+Rhaxx tries to disarm you, but fails.
+Rhaxx has some big nasty wounds and scratches. 
+
+<30/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 2 rounds]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+
+Your pierce misses Rhaxx.
+Your pierce misses Rhaxx.
+Rhaxx parries your attack.
+Rhaxx parries your attack.
+You dodge Rhaxx's attack.
+You dodge Rhaxx's attack.
+Rhaxx has some big nasty wounds and scratches. 
+
+<30/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+jab
+Rhaxx blocks your jab with a shield.
+Rhaxx has some big nasty wounds and scratches. 
+
+<30/2024hp 402/402m 406/406mv [Offensive] [uppercut: ready in 1 round]> 
+ <The Hall of Costs [NW]> Night Time 4:30am>
+
+Rhaxx dodges your attack.
+Rhaxx blocks your attack with a shield.
+Rhaxx dodges your attack.
+Rhaxx parries your attack.
+Rhaxx dodges your attack.
+Rhaxx's wrath misses you.
+You dodge Rhaxx's attack.
+Rhaxx's wrath decimates you!
+You sure are BLEEDING!
+Rhaxx's wrath decimates you!
+You have been KILLED!!
+
+[ Bloodlust ] Bronson got ROCKED by Rhaxx [ Black Robes ] 
+You receive 1 pk point(s) for your sacrifice.
+Your spirit leaves your corpse as your body has perished.
+
+<1/2009hp 402/232m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Commons [NESWUD]> Night Time 4:30am>
+cgos Thank you for the lessons
+You clan gossip 'Thank you for the lessons'
+
+<1/2009hp 402/232m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Commons [NESWUD]> Night Time 4:30am>
+land
+TICK IN 5 SECONDS.
+You float gently to the ground.
+
+<1/2009hp 402/232m 406/406mv [Offensive] [uppercut: ready]> 
+ <The Commons [NESWUD]> Night Time 4:30am>
+slee
+You go to sleep.

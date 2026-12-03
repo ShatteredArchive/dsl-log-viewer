@@ -96,8 +96,15 @@ export function parseDmgLine(line: string): ParsedDmg | null {
   return null;
 }
 
+// Some logs end a damage line with a one-letter marker after two or more spaces ("Your pierce hits Rhaxx.  V").
+// It is not part of the target's name; left on, it made "Rhaxx" and "Rhaxx.  V" two different targets.
+const TRAILING_MARK_RE = /([.!])[ \t]{2,}[A-Z][ \t]*(?=[\r\n]*$)/;
+
 // Matches "[ Room Name ] " at the start of a line
 const ROOM_PREFIX_RE = /^\s*\[\s*[^\]]*\]\s*/;
+
+/** Source name for item-proc damage ("A flash of holy power erupts from <item> and hits X!"). */
+export const WEAPON_EFFECT = 'Weapon effect';
 
 /**
  * Extract the attacker name from the left side of the plain-text line.
@@ -113,7 +120,14 @@ export function dmgSource(plain: string, keyIdx: number): string {
     .replace(/[,:;.\s]+$/, '')      // strip trailing punctuation
     .trim();
   if (!left) return '?';
+  // "You get hit by Rhaxx's concealed dagger!": damage taken, so the source is the one named after "by".
+  const hitBy = /^You (?:get|got) hit by (?:an?\s+|the\s+)?(.+?)['’]s\s/i.exec(plain.replace(ROOM_PREFIX_RE, ''));
+  if (hitBy) return hitBy[1].trim();
   if (left.startsWith('Your ') || left.startsWith('You ')) return 'You';
+  // "A flash of holy power erupts from a pair of bull elephant leather pit wraps and hits Tobryck!":
+  // an item proc. The line names the item, not who wears it, so it gets its own row rather than
+  // a sentence fragment as an "actor".
+  if (/^An?\s.*\berupts from\b/i.test(left)) return WEAPON_EFFECT;
   // "Reitrulim's shocking bite" → "Reitrulim"
   const possIdx = left.indexOf("'s ");
   if (possIdx !== -1) return left.slice(0, possIdx).trim();
@@ -131,9 +145,13 @@ export function dmgTarget(textAfterKey: string): string {
   // Strip leading decoration chars (*, >, <, =, !) and whitespace
   const text = textAfterKey
     .replace(/^[\s*><!=\-]+/, '')
+    .replace(TRAILING_MARK_RE, '$1')
     .replace(/[!\r\n.]+$/, '')
     .trim();
   if (!text) return '?';
+
+  // "You get hit by Rhaxx's concealed dagger!": the one hit is you.
+  if (/^by\s+\S.*['’]s\s/i.test(text)) return 'you';
 
   // "a X" / "an X" — target prefixed with article
   const aMatch = text.match(/^an?\s+(\S.*)/i);
@@ -183,16 +201,19 @@ interface DefenceRule {
 }
 
 // ['’]: the game uses a plain apostrophe; the second form guards against pasted logs.
+// SK: what was attacked with. Usually "attack", but a named skill shows through ("parries your jab.",
+// "dodges your uppercut.", "blocks your jab with a shield."; the corpus also has "parries your tiger strike.").
+const SK = '(?:attack|[a-z]+(?: [a-z]+)?)';
 const DEFENCE_RULES: DefenceRule[] = [
   // dodge
-  { kind: 'dodge', re: /^You dodge (?<a>.+?)['’]s attack\.$/, defender: 'You' },                       // [corpus]
-  { kind: 'dodge', re: /^(?<d>.+?) dodges your attack\.$/, attacker: 'You' },                           // [corpus]
+  { kind: 'dodge', re: new RegExp(`^You dodge (?<a>.+?)['’]s ${SK}\\.$`), defender: 'You' },              // [corpus]
+  { kind: 'dodge', re: new RegExp(`^(?<d>.+?) dodges your ${SK}\\.$`), attacker: 'You' },                  // [corpus]
   // parry
-  { kind: 'parry', re: /^You parry (?<a>.+?)['’]s attack\.$/, defender: 'You' },                        // [corpus]
-  { kind: 'parry', re: /^(?<d>.+?) parries your attack\.$/, attacker: 'You' },                          // [corpus]
+  { kind: 'parry', re: new RegExp(`^You parry (?<a>.+?)['’]s ${SK}\\.$`), defender: 'You' },               // [corpus]
+  { kind: 'parry', re: new RegExp(`^(?<d>.+?) parries your ${SK}\\.$`), attacker: 'You' },                 // [corpus]
   // shield block
-  { kind: 'shield block', re: /^You block (?<a>.+?)['’]s attack with your shield\.$/, defender: 'You' },  // [corpus]
-  { kind: 'shield block', re: /^(?<d>.+?) blocks your attack with a shield\.$/, attacker: 'You' },        // [corpus]
+  { kind: 'shield block', re: new RegExp(`^You block (?<a>.+?)['’]s ${SK} with your shield\\.$`), defender: 'You' }, // [corpus]
+  { kind: 'shield block', re: new RegExp(`^(?<d>.+?) blocks your ${SK} with a shield\\.$`), attacker: 'You' },       // [corpus]
   // danger sense: the self form and the bystander form never name the attacker
   { kind: 'danger sense', re: /^You sense you['’]re about to be hit and deflect the blow\.$/, defender: 'You' }, // [owner]
   { kind: 'danger sense', re: /^(?<d>.+?) senses your attack coming and avoids its blow\.$/, attacker: 'You' },    // [corpus]
@@ -222,7 +243,7 @@ export function canonActor(name: string): string {
  */
 export function parseDefenceLine(line: string): (DefenceInfo & { defender: string; attacker: string }) | null {
   if (line.length > 400) return null;
-  const plain = stripAnsi(line).replace(/[\r\n]+$/, '').replace(ROOM_PREFIX_RE, '').trim();
+  const plain = stripAnsi(line).replace(/[\r\n]+$/, '').replace(ROOM_PREFIX_RE, '').replace(TRAILING_MARK_RE, '$1').trim();
   for (const rule of DEFENCE_RULES) {
     const m = rule.re.exec(plain);
     if (!m) continue;
